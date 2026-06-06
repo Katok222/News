@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+header,
+nav,
+section,
+article,
+footer {
+  border: 1px solid #999;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+article {
+  min-height: 120px;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+a {
+  color: inherit;
+}
+
+h3 {
+  margin-top: 0;
+}
